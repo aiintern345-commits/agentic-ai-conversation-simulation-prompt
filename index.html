@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+
+        <div class="form-card">
+
+            <h1>Agentic AI Conversation Simulator</h1>
+
+            <p class="subtitle">
+                Configure your AI agent's objectives, tools, constraints, and communication style.
+            </p>
+
+            <div class="form-grid">
+
+                <div class="input-group">
+                    <label for="scenario">Scenario</label>
+                    <input
+                        type="text"
+                        id="scenario"
+                        placeholder="Project Manager AI">
+                </div>
+
+                <div class="input-group">
+                    <label for="goal">Goal</label>
+                    <textarea
+                        id="goal"
+                        placeholder="Plan a website launch"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="tools">Available Tools</label>
+                    <textarea
+                        id="tools"
+                        placeholder="Calendar, Email, Spreadsheet"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="constraints">Constraints</label>
+                    <textarea
+                        id="constraints"
+                        placeholder="Budget under $5000"></textarea>
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="tone">Conversation Tone</label>
+
+                    <select id="tone">
+                        <option>Professional</option>
+                        <option>Friendly</option>
+                        <option>Formal</option>
+                        <option>Analytical</option>
+                        <option>Executive</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button
+                id="generateBtn"
+                class="generate-btn">
+                Generate Simulation
+            </button>
+
+        </div>
+
+        <!-- Generated Output Appears Here -->
+        <div id="result" class="result-card"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
